@@ -3,4 +3,9 @@
 .venv/
 venv/
 __pycache__/
+.pytest_cache/
 *.pyc
+
+build/
+
+seen_posts.local.json
